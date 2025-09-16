@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aurora AI</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #2b1055, #7597de);
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+    }
+
+    .container {
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    h1 {
+      font-size: 4rem;
+      margin: 0;
+      color: #c084fc;
+      text-shadow: 0 0 15px #9333ea;
+      animation: glow 3s infinite alternate;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 300;
+      color: #e9d5ff;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      background: linear-gradient(45deg, #9333ea, #a855f7);
+      color: white;
+      padding: 15px 40px;
+      border: none;
+      border-radius: 30px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #a855f7;
+    }
+
+    .mensagem {
+      margin-top: 30px;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #e9d5ff;
+      display: none;
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #9333ea; }
+      to { text-shadow: 0 0 30px #c084fc; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Aurora AI</h1>
+    <h2>Explorando o futuro da Inteligência Artificial</h2>
+    <button class="btn" onclick="mostrarMensagem()">Saiba Mais</button>
+    <p id="mensagem" class="mensagem">Obrigado pela atenção 🚀</p>
+  </div>
+
+  <script>
+    function mostrarMensagem() {
+      document.getElementById("mensagem").style.display = "block";
+    }
+  </script>
+</body>
+</html>
